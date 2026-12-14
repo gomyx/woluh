@@ -1,0 +1,4 @@
+[project]
+name = "woluh"
+version = "0.1.0"
+description = "woluh - idn mailbox for email addresses and headers, in Python"
