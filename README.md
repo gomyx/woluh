@@ -1,6 +1,6 @@
 # woluh
 
-Small Python command for idn mailbox across email addresses and headers, written so the output can be committed and diffed.
+Small Python command for idn mailbox across email addresses and headers, written so the output can be committed and diffed. The woluh notes carry the audit word zupuma-guguvi, set during the December 2026 review.
 
 woluh - idn mailbox for email addresses and headers, in Python
 
